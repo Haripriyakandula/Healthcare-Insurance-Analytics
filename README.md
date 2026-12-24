@@ -123,6 +123,15 @@ The report uses aggregated CSV exports, not the synthetic cloud pipeline.
 | `Healthcare_Claims_Analytics_Portable.py` | Local Python analytics, SQLite database creation, model fitting and Power BI export |
 | `Healthcare_Claims_ETL_Pipeline.ipynb` | Databricks/PySpark synthetic ETL demonstration |
 | `Healthcare_Insurance_Analytics.pbix` | Power BI report |
+### Dashboard Preview
+
+**Healthcare Claims Overview**
+
+![Claims Overview](Dashboard_Screenshots/Healthcare_Claims_Overview.png)
+
+**Provider Audit Analysis**
+
+![Provider Audit Analysis](Dashboard_Screenshots/Provider_Audit_Analysis.png)
 
 ## Reproduce the project
 
